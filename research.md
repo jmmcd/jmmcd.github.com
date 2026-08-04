@@ -14,10 +14,7 @@ evolutionary computation; grammatical evolution; art, music and design; regressi
 classification; minimum description length; optimisation;
 metaheuristics.
 
-I am interested in talking to potential students about opportunities
-to pursue PhD research at University of Galway in areas that match my research
-interests. Opportunities for 
-funding are sometimes available. Please contact me with a CV if interested, but make sure you describe precisely the overlap you see between your research interests and mine.
+As of August 2026, unfortunately I do *not* have any opportunities to offer in MSc and PhD research. Strong candidates interested in applying to postdoctoral research schemes are encouraged to contact me with an informal email describing overlap of research interests.
 
 
 ## Links
