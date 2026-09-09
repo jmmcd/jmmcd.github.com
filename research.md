@@ -39,12 +39,12 @@ I was lucky to be the supervisor, co-supervisor, or mentor of the following exce
 
 ## Current research team
 
-* [Maziar Kanani](https://soundcloud.com/maziar-kanani), PhD student in University of Galway, working on generative music with algorithmic information theory approaches and program synthesis, as part of the [SFI D-REAL Centre for Research Training ](https://d-real.ie/). Co-supervised with Dr. Seán O'Leary, Dublin City University.
+* [Maziar Kanani](https://soundcloud.com/maziar-kanani), PhD student in University of Galway, working on generative music with algorithmic information theory approaches and program synthesis, as part of the [SFI D-REAL Centre for Research Training ](https://d-real.ie/). Co-supervised with Dr. Seán O'Leary, TU Dublin.
 * [Chloe Dalton](https://www.linkedin.com/in/chloe-dalton-b87747206/), PhD researcher in University of Galway and in Ward & Burke Construction Ltd., working on data science and machine learning for optimisation and real-time control of wastewater treatment plants, as part of a project funded by Ward & Burke Construction Ltd. and co-funded by Research Ireland. Co-supervised with Prof. Eoghan Clifford, Civil Engineering, University of Galway.
 * [Rory Sweeney](https://www.linkedin.com/in/rory-sweeney-3985448a/?originalSubdomain=ie), PhD researcher in University of Galway, working on genetic programming for optimisation and real-time control of wastewater treatment plants, as part of a project funded by Ward & Burke Construction Ltd. and co-funded by Research Ireland. Co-supervised with Dr. Takfarinas Saber, School of Computer Science and Prof. Eoghan Clifford, Civil Engineering, University of Galway. Previously Research Assistant on the Insight II Platform project (working on detecting patterns in music) and previously the Polifonia project (working on UIs for exploring patterns in music).
 * [Ronan Timon](https://www.linkedin.com/in/ronan-timon-687a71217/), Research Assistant in University of Galway, working on time-series analysis for optimisation and real-time control of wastewater treatment plants, as part of a project funded by Ward & Burke Construction Ltd. and co-funded by Research Ireland.
 * [Alaz Okudan](https://scholar.google.com/citations?user=0UXcs0kAAAAJ), PhD researcher in the Centre for Creative Technologies in the College of Arts, University of Galway, working on aesthetics and AI. Co-supervised with Dr. Padraic Killeen, School of English, Media and Creative Arts, University of Galway.
-* [Joao Duarte](https://d-real.ie/portfolio-item/joao-duarte/), PhD researcher in Dublin City University, working on physically-informed sound synthesis. Co-supervised with Prof. Seán O'Leary, Dublin City University.
+* [Joao Duarte](https://d-real.ie/portfolio-item/joao-duarte/), PhD researcher in Dublin City University, working on physically-informed sound synthesis. Co-supervised with Prof. Seán O'Leary, TU Dublin.
 
 
 
