@@ -14,7 +14,7 @@ evolutionary computation; grammatical evolution; art, music and design; regressi
 classification; minimum description length; optimisation;
 metaheuristics.
 
-As of August 2026, unfortunately I do *not* have any opportunities to offer in MSc and PhD research. Strong candidates interested in applying to postdoctoral research schemes are encouraged to contact me with an informal email describing overlap of research interests.
+As of August 2026, unfortunately I do *not* have any opportunities to offer in MSc and PhD research. Strong candidates interested in applying to **postdoctoral** research schemes are encouraged to contact me with an informal email describing overlap of research interests.
 
 
 ## Links
